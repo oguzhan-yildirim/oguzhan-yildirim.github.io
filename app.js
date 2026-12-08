@@ -33,8 +33,8 @@ const I18N = {
     'projects.sub': 'Her biri etkileşimli SEP-1865 MCP App arayüzü, evrensel stdio sunucusu ve tek komutluk CLI ile paketlenmiş açık kaynak araçlar.',
 
     'p.zhann.cat': 'Görsel Kanvas & Orkestra',
-    'p.zhann.stats': '14 tool · 187/187 test',
-    'p.zhann.desc': "Grasshopper ve mimari bubble diagram yaklaşımıyla çoklu ajan akışlarını çizer: yetki baloncukları, sohbet geçmişini görmeyen kör jüri panelleri, plato ve gerileme tespitli puan kapıları ve insan onay noktaları. Tek tıkla Claude Code, Codex, Cursor, Antigravity ve Gemini CLI'a derler.",
+    'p.zhann.stats': '16 tool · 192/192 test',
+    'p.zhann.desc': "Grasshopper ve mimari bubble diagram yaklaşımıyla çoklu ajan akışlarını çizer; yetki baloncuklarında MCP X-Ray, ajanlarda Skill Doctor & Find My Skill, derlemede Switchboard ve koşu panelinde gizli veri temizleyen Blackbox HTML Replay tek çatı altında birleşir.",
 
     'p.fms.cat': 'Keşif & Güvenlik',
     'p.fms.stats': '13 tool · 10/10 test',
@@ -171,8 +171,8 @@ const I18N = {
     'projects.sub': 'Each ships as a single-file interactive SEP-1865 MCP App UI, a universal stdio MCP server, and a zero-install CLI.',
 
     'p.zhann.cat': 'Visual Canvas & Conductor',
-    'p.zhann.stats': '14 tools · 187/187 tests',
-    'p.zhann.desc': 'Design multi-agent workflows as visual bubble diagrams: permission bubbles, blind judge panels that never see the chat history, score gates with plateau and regression detection, and human-only checkpoints. Compiles to Claude Code, Codex, Cursor, Antigravity, and Gemini CLI.',
+    'p.zhann.stats': '16 tools · 192/192 tests',
+    'p.zhann.desc': 'Design multi-agent workflows as visual bubble diagrams with blind judge panels, score gates, and human checkpoints — unifying MCP X-Ray on bubbles, Skill Doctor & Find My Skill on agents, Switchboard on 5-host compile, and Blackbox redacted HTML replays.',
 
     'p.fms.cat': 'Discovery & Security',
     'p.fms.stats': '13 tools · 10/10 tests',
