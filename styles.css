@@ -921,6 +921,95 @@ button:hover .arrow-ne {
   transform: scale(1.018);
 }
 
+/* cinezhann filmstrip preview inside flagship mock-window */
+.cine-stage {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #0B0F18;
+}
+
+.cine-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.cine-frame {
+  margin: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #121723;
+}
+
+.cine-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  transition: transform 0.5s var(--ease-out);
+}
+
+.bento-card:hover .cine-frame img {
+  transform: scale(1.04);
+}
+
+.cine-frame figcaption {
+  padding: 6px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  font-size: 9.5px;
+  color: #E2E8F0;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.cine-frame figcaption em {
+  font-style: normal;
+  color: #94A0B4;
+  font-size: 8.5px;
+}
+
+.cine-timeline {
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #101522;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 9.5px;
+  color: #94A0B4;
+}
+
+.cine-track-badge {
+  color: #FFB547;
+  font-weight: 700;
+}
+
+.cine-track-sep {
+  opacity: 0.45;
+}
+
+.cine-track-ok {
+  margin-left: auto;
+  color: #34D399;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .cine-strip {
+    grid-template-columns: 1fr;
+  }
+  .cine-track-ok {
+    margin-left: 0;
+  }
+}
+
 .bento-body {
   padding: 20px 22px 22px;
   display: flex;
