@@ -1151,6 +1151,29 @@ button:hover .arrow-ne {
   background: var(--accent-soft);
 }
 
+.repo-link--live {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.repo-link--live:hover {
+  background: var(--accent);
+  color: #0b0c10;
+}
+
+.icon-copy-btn--live {
+  text-decoration: none;
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.icon-copy-btn--live:hover {
+  background: var(--accent);
+  color: #0b0c10;
+}
+
 /* ==========================================================================
    Open Source Catalog
    ========================================================================== */

@@ -75,6 +75,8 @@ const I18N = {
 
     'common.copyNpx': 'npx kopyala',
     'common.copyClone': 'git clone',
+    'common.liveDemo': 'Canlı Demo',
+    'common.live3d': '3B Sahne',
     'common.copy': 'Kopyala',
     'common.copied': 'Kopyalandı!',
 
@@ -222,6 +224,8 @@ const I18N = {
 
     'common.copyNpx': 'copy npx',
     'common.copyClone': 'git clone',
+    'common.liveDemo': 'Live Demo',
+    'common.live3d': '3D Stage',
     'common.copy': 'Copy',
     'common.copied': 'Copied!',
 
