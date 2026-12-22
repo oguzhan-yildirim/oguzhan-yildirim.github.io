@@ -37,7 +37,7 @@ const I18N = {
     'p.zhann.desc': "Grasshopper ve mimari bubble diagram yaklaşımıyla çoklu ajan akışlarını çizer; yetki baloncuklarında MCP X-Ray, ajanlarda Skill Doctor & Find My Skill, derlemede Switchboard ve koşu panelinde gizli veri temizleyen Blackbox HTML Replay tek çatı altında birleşir.",
 
     'p.cinezhann.cat': 'Film & Animasyon Motoru',
-    'p.cinezhann.stats': '8 film · 36 stil · 55/55 test',
+    'p.cinezhann.stats': '8 film · 36 stil · 342/342 test',
     'p.cinezhann.desc': "Nano Banana 3 görsellerinden kodla yapılan kesme kâğıt animasyon film kiti. Katmanlı mekânlar, poz sayfaları, deterministik Three.js kamera/plan motoru, OfflineAudioContext -14 LUFS ses mastering, 9'u Türk geleneği 36 stil tarifi ve 8 hazır örnek film — API anahtarı şart değil.",
 
     'p.fms.cat': 'Keşif & Güvenlik',
@@ -184,7 +184,7 @@ const I18N = {
     'p.zhann.desc': 'Design multi-agent workflows as visual bubble diagrams with blind judge panels, score gates, and human checkpoints — unifying MCP X-Ray on bubbles, Skill Doctor & Find My Skill on agents, Switchboard on 5-host compile, and Blackbox redacted HTML replays.',
 
     'p.cinezhann.cat': 'Film & Animation Engine',
-    'p.cinezhann.stats': '8 films · 36 styles · 55/55 tests',
+    'p.cinezhann.stats': '8 films · 36 styles · 342/342 tests',
     'p.cinezhann.desc': 'Cut-paper animated films made with code from Nano Banana 3 pictures. Layered places, character pose sheets, deterministic Three.js shot engine, OfflineAudioContext -14 LUFS audio mastering, 36 style recipes (9 Turkish traditions), and 8 ready-to-render films — no API key required.',
 
     'p.fms.cat': 'Discovery & Security',
