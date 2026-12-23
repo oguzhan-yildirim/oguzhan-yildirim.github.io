@@ -33,7 +33,7 @@ const I18N = {
     'projects.sub': 'Etkileşimli SEP-1865 MCP App eklentileri, görsel ajan orkestrasyonu ve Nano Banana 3 tabanlı kesme kâğıt animasyon motoru — tamamı açık kaynak ve yerel öncelikli.',
 
     'p.zhann.cat': 'Görsel Kanvas & Orkestra',
-    'p.zhann.stats': '17 tool · 203/203 test',
+    'p.zhann.stats': '17 tool · 208/208 test',
     'p.zhann.desc': "Grasshopper ve mimari bubble diagram yaklaşımıyla çoklu ajan akışlarını çizer; yetki baloncuklarında MCP X-Ray, ajanlarda Skill Doctor & Find My Skill, derlemede Switchboard ve koşu panelinde gizli veri temizleyen Blackbox HTML Replay tek çatı altında birleşir.",
 
     'p.cinezhann.cat': 'Film & Animasyon Motoru',
@@ -182,7 +182,7 @@ const I18N = {
     'projects.sub': 'Interactive SEP-1865 MCP App plugins, visual multi-agent orchestration, and a Nano Banana 3 cut-paper film engine — all local-first and open source.',
 
     'p.zhann.cat': 'Visual Canvas & Conductor',
-    'p.zhann.stats': '17 tools · 203/203 tests',
+    'p.zhann.stats': '17 tools · 208/208 tests',
     'p.zhann.desc': 'Design multi-agent workflows as visual bubble diagrams with blind judge panels, score gates, and human checkpoints — unifying MCP X-Ray on bubbles, Skill Doctor & Find My Skill on agents, Switchboard on 5-host compile, and Blackbox redacted HTML replays.',
 
     'p.cinezhann.cat': 'Film & Animation Engine',
