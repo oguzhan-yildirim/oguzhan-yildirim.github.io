@@ -4,15 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="dark" />
-    <title>cinezhann v0.8.0 — Interactive 3D WebGL2 Stage &amp; Layer Explosion</title>
+    <title>cinezhann v0.8.0 — Interactive 3D WebGL2 Stage, Custom Layers &amp; WebM Export</title>
     <meta
       name="description"
-      content="Explore real cinezhann films live in your browser with Three.js WebGL2: drag to orbit 3D parallax sheets (cam.sheets), switch 16:9 and 9:16 framing, synthesize procedural WebAudio sound, and inspect film.js."
+      content="Explore real cinezhann films live in Three.js WebGL2, drop your own PNG/JPG layers into a 3D parallax stack, switch 16:9 and 9:16 framing, synthesize procedural WebAudio, and export 3D orbit WebM videos right in your browser."
     />
-    <meta property="og:title" content="cinezhann — Live 3D WebGL2 Cinema Stage" />
+    <meta property="og:title" content="cinezhann — Live 3D WebGL2 Cinema Stage &amp; Custom Layer Builder" />
     <meta
       property="og:description"
-      content="Zero-install interactive 3D layer-explosion viewer for cinezhann v0.8.0. Spin flat painted layers in Three.js WebGL2."
+      content="Zero-install Three.js WebGL2 layer-explosion viewer: drag to orbit real cut-paper films, drop your own PNG/JPG layers, and export 3D orbit WebM clips."
     />
     <meta property="og:url" content="https://oguzhan-yildirim.github.io/cinezhann/" />
     <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
@@ -55,6 +55,13 @@
                 sandbox="allow-scripts allow-same-origin"
               ></iframe>
               <div class="orbit-pad" id="orbit-pad" title="Drag to orbit 3D layers · Scroll to dolly · Double-click to reset"></div>
+
+              <div class="stage-drop-overlay" id="stage-drop-overlay" hidden>
+                <div class="stage-drop-overlay__box">
+                  <strong>Drop PNG / JPG / WebP layers</strong>
+                  <span>Each image becomes a 3D Z-depth parallax sheet in WebGL2</span>
+                </div>
+              </div>
 
               <div class="hud hud--tl">
                 <span class="hud__chip" id="hud-hint">
@@ -116,6 +123,27 @@
                 ⟳ Auto-Orbit
               </button>
             </div>
+            <button type="button" class="btn-record" id="btn-record-webm" title="Record a seamless 5s 3D exploded orbit WebM directly from WebGL2">
+              <span class="rec-dot" aria-hidden="true"></span>
+              <span id="record-label">Export 3D Orbit (WebM · 5s)</span>
+            </button>
+            <p class="record-status" id="record-status" hidden></p>
+          </div>
+
+          <div class="dock__card dock__card--custom" id="custom-card">
+            <div class="dock__head">
+              <span class="eyebrow">CUSTOM 3D LAYER STACK</span>
+              <div class="custom-head-acts">
+                <button type="button" class="link-btn" id="btn-sample-layers">Sample PNGs</button>
+                <button type="button" class="link-btn link-btn--muted" id="btn-clear-layers" hidden>Clear</button>
+              </div>
+            </div>
+            <div class="dropzone" id="layer-dropzone" tabindex="0" role="button" aria-label="Drop PNG, JPG, or WebP layers to build a custom 3D scene">
+              <input type="file" id="layer-file-input" accept="image/png,image/jpeg,image/webp" multiple hidden />
+              <span class="dropzone__title">+ Drop 2–6 PNG / JPG layers</span>
+              <span class="dropzone__sub">or click to pick · ordered back → front in 3D</span>
+            </div>
+            <div class="custom-layers" id="custom-layer-list" hidden></div>
           </div>
 
           <div class="dock__card">

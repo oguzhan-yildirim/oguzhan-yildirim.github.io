@@ -33,12 +33,12 @@ const I18N = {
     'projects.sub': 'Etkileşimli SEP-1865 MCP App eklentileri, görsel ajan orkestrasyonu ve Nano Banana 3 tabanlı kesme kâğıt animasyon motoru — tamamı açık kaynak ve yerel öncelikli.',
 
     'p.zhann.cat': 'Görsel Kanvas & Orkestra',
-    'p.zhann.stats': '17 tool · 208/208 test',
-    'p.zhann.desc': "Grasshopper ve mimari bubble diagram yaklaşımıyla çoklu ajan akışlarını çizer; yetki baloncuklarında MCP X-Ray, ajanlarda Skill Doctor & Find My Skill, derlemede Switchboard ve koşu panelinde gizli veri temizleyen Blackbox HTML Replay tek çatı altında birleşir.",
+    'p.zhann.stats': '17 tool · 217/217 test',
+    'p.zhann.desc': "Grasshopper ve mimari bubble diagram yaklaşımıyla çoklu ajan akışlarını çizer; 7 hazır şablon, paylaşılabilir #flow URL'leri, .zhann.json içe/dışa aktarım, yetki baloncuklarında MCP X-Ray, ajanlarda Skill Doctor & Find My Skill ve 5 platform derleyicisi tek çatı altında birleşir.",
 
     'p.cinezhann.cat': 'Film & Animasyon Motoru',
     'p.cinezhann.stats': '8 film · 36 stil · 342/342 test',
-    'p.cinezhann.desc': "Nano Banana 3 görsellerinden kodla yapılan kesme kâğıt animasyon film kiti. Katmanlı mekânlar, poz sayfaları, deterministik Three.js kamera/plan motoru, OfflineAudioContext -14 LUFS ses mastering, 9'u Türk geleneği 36 stil tarifi ve 8 hazır örnek film — API anahtarı şart değil.",
+    'p.cinezhann.desc': "Nano Banana 3 görsellerinden kodla yapılan kesme kâğıt animasyon film kiti. Katmanlı mekânlar, Three.js 3B kamera motoru, tarayıcıda kendi PNG katmanlarını yükleyip 3B WebM dışa aktarma, OfflineAudioContext -14 LUFS ses mastering ve 36 stil tarifi — API anahtarı şart değil.",
 
     'p.fms.cat': 'Keşif & Güvenlik',
     'p.fms.stats': '6 tool · 27/27 test',
@@ -72,6 +72,15 @@ const I18N = {
     'oss.blackbox': 'Otomatik oturum keşfi, gizli veri ve PII temizliği, adım zaman çizelgesi ve bağımsız HTML replay.',
     'oss.doctor': 'Çakışan kural dosyaları, tetikleyici çarpışmaları, kırık referanslar ve skill sağlık puanlaması.',
     'oss.switchboard': 'Tek tık MCP profilleri, dry-run fark önizleme, otomatik geri alma yedekleri ve çapraz ajan eşitleme.',
+
+    'upstream.eyebrow': 'UPSTREAM KATKILAR · MCP EKOSİSTEMİ',
+    'upstream.title': 'Ana ekosistem depolarına gönderilen düzeltmeler',
+    'upstream.pr1.badge': 'MERGED · v4.30.43',
+    'upstream.pr1.desc': 'OAuth onay ekranında Object.prototype scope adlarının güvenli işlenmesi; birleştirildi ve fastmcp v4.30.43 ile yayınlandı.',
+    'upstream.pr2.badge': 'OPEN · 3/3 CI GREEN',
+    'upstream.pr2.desc': "Proxy JWT yayınlamasında ek ve ön-ekli claim'lerin korumalı token alanlarını (aud, scope, client_id) ezmesini engelleyen güvenlik düzeltmesi.",
+    'upstream.pr3.badge': 'OPEN · OFFICIAL SDK',
+    'upstream.pr3.desc': "Resmi MCP Apps SDK'sında App kapandığında autoResize ResizeObserver dinleyicisinin otomatik temizlenmesini sağlayan yaşam döngüsü düzeltmesi.",
 
     'common.copyNpx': 'npx kopyala',
     'common.copyClone': 'git clone',
@@ -182,12 +191,12 @@ const I18N = {
     'projects.sub': 'Interactive SEP-1865 MCP App plugins, visual multi-agent orchestration, and a Nano Banana 3 cut-paper film engine — all local-first and open source.',
 
     'p.zhann.cat': 'Visual Canvas & Conductor',
-    'p.zhann.stats': '17 tools · 208/208 tests',
-    'p.zhann.desc': 'Design multi-agent workflows as visual bubble diagrams with blind judge panels, score gates, and human checkpoints — unifying MCP X-Ray on bubbles, Skill Doctor & Find My Skill on agents, Switchboard on 5-host compile, and Blackbox redacted HTML replays.',
+    'p.zhann.stats': '17 tools · 217/217 tests',
+    'p.zhann.desc': 'Design multi-agent workflows as visual bubble diagrams with 7 templates, shareable #flow URLs, .zhann.json import/export, blind judge panels, score gates, and zero-API-key compilation across 5 coding agents.',
 
     'p.cinezhann.cat': 'Film & Animation Engine',
     'p.cinezhann.stats': '8 films · 36 styles · 342/342 tests',
-    'p.cinezhann.desc': 'Cut-paper animated films made with code from Nano Banana 3 pictures. Layered places, character pose sheets, deterministic Three.js shot engine, OfflineAudioContext -14 LUFS audio mastering, 36 style recipes (9 Turkish traditions), and 8 ready-to-render films — no API key required.',
+    'p.cinezhann.desc': 'Cut-paper animated films made with code from Nano Banana 3 pictures. Deterministic Three.js camera & pose rig, browser custom PNG layer stack + 3D orbit WebM export, -14 LUFS audio mastering, and 36 style recipes — no API key required.',
 
     'p.fms.cat': 'Discovery & Security',
     'p.fms.stats': '6 tools · 27/27 tests',
@@ -221,6 +230,15 @@ const I18N = {
     'oss.blackbox': 'Local session discovery, automatic secret & PII redaction, tool timeline, and standalone HTML replay.',
     'oss.doctor': 'Conflicting rule files, skill trigger collisions, broken references, and skill health grading.',
     'oss.switchboard': 'One-click MCP profiles, dry-run diff previews, atomic rollback backups, and cross-agent sync.',
+
+    'upstream.eyebrow': 'UPSTREAM CONTRIBUTIONS · MCP ECOSYSTEM',
+    'upstream.title': 'Fixes shipped to core ecosystem repositories',
+    'upstream.pr1.badge': 'MERGED · v4.30.43',
+    'upstream.pr1.desc': 'Safe rendering of Object.prototype scope names on the OAuth consent screen — merged and released live in fastmcp v4.30.43.',
+    'upstream.pr2.badge': 'OPEN · 3/3 CI GREEN',
+    'upstream.pr2.desc': 'Security fix preventing additional and prefixed claims from overwriting protected proxy JWT claims (aud, scope, client_id).',
+    'upstream.pr3.badge': 'OPEN · OFFICIAL SDK',
+    'upstream.pr3.desc': 'Lifecycle fix automatically cleaning up the autoResize ResizeObserver when an official MCP Apps SDK App instance closes.',
 
     'common.copyNpx': 'copy npx',
     'common.copyClone': 'git clone',
